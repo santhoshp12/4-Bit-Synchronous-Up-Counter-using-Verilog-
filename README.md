@@ -93,6 +93,7 @@ modules.
 • If reset is asserted (1), the counter returns to 0000.
 • After reset is de-asserted, the counter resumes counting.
 ## Output:
+<img width="2720" height="1530" alt="4 bit synchronous op" src="https://github.com/user-attachments/assets/1ca5c69d-4d16-40ad-8682-e75e80dfbc0a" />
 
 ## Conclusion:
 • A 4-bit synchronous up counter was successfully implemented using JK
