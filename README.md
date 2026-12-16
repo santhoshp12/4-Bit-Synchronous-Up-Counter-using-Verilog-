@@ -63,13 +63,7 @@ initial begin
  $monitor("Time = %0d, clk = %b, reset = %b, Q = %b", $time, clk, reset, Q);
 end
 endmodule
-```
-## Theory:
- • A synchronous counter is a type of counter where all flip-flops receive the clock pulse simultaneously. 
-• A 4-bit up counter counts from 0 to 15 (0000 to 1111) and then resets to 0. 
-• JK flip-flops are used to construct the counter. They toggle their state when both J and K inputs are 1. 
-• The counter's least significant bit (LSB) toggles on each clock pulse, while subsequent flip-flops toggle based on the state of the preceding flip-flop outputs. 
-
+``` 
 ## Procedure:
 1. Create a New Project:
 • Launch Vivado and select Create Project.
